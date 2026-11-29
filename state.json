@@ -3,10 +3,10 @@
     "6115227629": {
       "name": "Ashley",
       "joinedAt": 1782072154078,
-      "phase": "idle",
-      "askedAt": null,
-      "lastNagAt": null,
-      "lastAskedDate": "2026-11-28",
+      "phase": "awaiting",
+      "askedAt": 1795994422778,
+      "lastNagAt": 1795994422778,
+      "lastAskedDate": "2026-11-29",
       "lastConfirmedDate": null
     }
   },
